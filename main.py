@@ -1,1 +1,1 @@
-print("Hello DataTidy! I am ready to clean data.")
+print("Hello DataTidy! I am learning Git via Terminal.")
