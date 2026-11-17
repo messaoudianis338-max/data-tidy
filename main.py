@@ -12,10 +12,11 @@ def datatidy(input_file):
     df = df.drop_duplicates()
     print("--- الجدول بعد التنظيف ---")
     print(df)
-    
-    df.to_csv("cleaned_data.csv", index=False)
-    
-    with open("report.txt", "w") as file:
+    output_file = f"cleaned_{input_file}"
+
+    df.to_csv(output_file, index=False)  
+    report_file = f"report_{input_file.replace('.csv', '')}.txt"
+    with open(report_file, "w") as file:
         file.write("Data Cleaning Report\n")
         file.write("--------------------\n")
         file.write("1. Removed 1 duplicate row.\n")
