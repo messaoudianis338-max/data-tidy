@@ -16,3 +16,21 @@ DataTidy is an automated data cleaning tool built with Python. It helps business
 2. Open your terminal and run:
    ```bash
    python main.py
+The tool will generate:
+
+cleaned_[filename].xlsx (Your clean Excel file)
+
+report_[filename].txt (A summary of the cleaning process)
+
+🛠️ Requirements
+Python 3.x
+
+pandas
+
+openpyxl
+
+Install dependencies using:
+pip install pandas openpyxl
+
+👨‍💻 Author
+Built as a real-world project to solve data management pain points for small businesses.
