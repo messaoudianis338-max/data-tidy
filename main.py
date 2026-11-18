@@ -17,7 +17,7 @@ def datatidy(input_file):
     print(df)
     output_file = f"cleaned_{input_file}"
 
-    df.to_csv(output_file, index=False)  
+    df.to_excel(output_file.replace('.csv', '.xlsx'), index=False) 
     report_file = f"report_{input_file.replace('.csv', '')}.txt"
     with open(report_file, "w") as file:
         file.write("Data Cleaning Report\n")
