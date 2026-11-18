@@ -12,6 +12,7 @@ def datatidy(input_file):
     print(df.isnull().sum())
     
     df = df.drop_duplicates()
+    df = df.fillna("Unknown")
     print("--- الجدول بعد التنظيف ---")
     print(df)
     output_file = f"cleaned_{input_file}"
