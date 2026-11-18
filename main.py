@@ -1,5 +1,7 @@
+import os
+import pandas as pd
+
 def datatidy(input_file):
-    import pandas as pd
     
     # نستخدم المتغير input_file هنا
     df = pd.read_csv(input_file)
@@ -23,4 +25,9 @@ def datatidy(input_file):
         file.write("2. Found 1 missing value in 'Age' column.\n")
 
 # استدعاء الدالة (يجب أن يكون خارج الدالة، بدون أي مسافات)
-datatidy("test_data.csv")
+for filename in os.listdir("."):
+    if filename.endswith(".csv") and not filename.startswith("cleaned_"):
+        try:
+            datatidy(filename)
+        except Exception as e:
+            print(f"Error processing {filename}: {e}")

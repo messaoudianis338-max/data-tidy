@@ -1,0 +1,4 @@
+Data Cleaning Report
+--------------------
+1. Removed 1 duplicate row.
+2. Found 1 missing value in 'Age' column.
